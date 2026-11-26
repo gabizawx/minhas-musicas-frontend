@@ -1,4 +1,4 @@
-const urlBackend = "http://localhost:3000"
+const urlBackend = "https://minhas-musicas-backend.vercel.app"
 const parametros = new URLSearchParams(window.location.search)
 const id = parametros.get("id")
 const inputTitulo = document.getElementById("titulo")
